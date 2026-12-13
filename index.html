@@ -232,7 +232,6 @@ dialog .x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-ra
     <div class="filters reveal" id="filters">
       <button class="on" data-f="all">All</button>
       <button data-f="intern">Internship</button>
-      <button data-f="personal">Personal</button>
     </div>
     <div class="grid" id="grid"></div>
   </div>
@@ -302,7 +301,6 @@ const P=[
  {t:'Quizora',f:'intern',s:'In progress',c:['#D4193C','#540012'],e:'Q',d:'A retro-arcade word quiz in English, Kannada and Spanish, with its own look and words for kids, teens and pros.',st:['HTML','CSS','JavaScript'],l:'https://itsmehekmurthuza555-cpu.github.io/lingotran-internship/lingoquest/',g:'https://github.com/itsmehekmurthuza555-cpu/lingotran-internship/tree/main/lingoquest',m:['3 languages x 3 player groups x 3 levels: 1,080 questions','15-second timer, points, streaks, combos and a 50:50 power-up','Pixel-art picture questions in every round','Hear it: speaker and slow buttons to hear each word pronounced','Now rebuilding it with Node.js on Replit']},
  {t:'LingoFlip',f:'intern',s:'Internship task',c:['#8F001A','#2B010B'],e:'LF',d:'A Kannada word quiz: see an English word, pick the right Kannada answer out of 4 before the timer runs out.',st:['HTML','CSS','JavaScript'],l:'https://itsmehekmurthuza555-cpu.github.io/lingotran-internship/lingoflip/',g:'https://github.com/itsmehekmurthuza555-cpu/lingotran-internship/tree/main/lingoflip',m:['English word with 4 Kannada answer choices','Timer for every question','Built for the Lingotran LaunchPad internship']},
  {t:'About Me page',f:'intern',s:'Internship task',c:['#FF6B7A','#8F001A'],e:'Hi',d:'My first web page, built in the first week of my LaunchPad internship and reviewed by my mentor.',st:['HTML','CSS','Git','GitHub'],l:'https://itsmehekmurthuza555-cpu.github.io/lingotran-internship/about-me/',g:'https://github.com/itsmehekmurthuza555-cpu/lingotran-internship/tree/main/about-me',m:['First project of my internship','Learned Git, branches and pull requests','Improved after mentor feedback']},
- {t:'Portfolio v2',f:'personal',s:'Live',c:['#540012','#D4193C'],e:'MM',d:'This site. Designed in Figma with a cherry glass look, animated background and smooth transitions.',st:['Figma','HTML','CSS','JavaScript'],m:['Designed first in Figma, then coded','Live animated tech background','Tilt cards, scroll reveals and button effects']}
 ];
 const lk=p=>(p.l||p.g)?`<div class="lk">${p.l?`<a class="btn main sm" href="${p.l}" target="_blank" rel="noopener">Live demo ↗</a>`:''}${p.g?`<a class="btn sm" href="${p.g}" target="_blank" rel="noopener">Code on GitHub ↗</a>`:''}</div>`:'';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
